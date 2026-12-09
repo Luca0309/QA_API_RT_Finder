@@ -1,6 +1,18 @@
 {
-  "latestVersion": "2.24.3",
+  "latestVersion": "2.30.0",
   "releases": [
+    {
+      "version": "2.30.0",
+      "title": "내 프로젝트 및 시작 화면 설정",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.30.0/navi-qa-api-finder-v2.30.0.zip",
+      "changes": [
+        "Appcenter 계정의 프로젝트와 앱을 내 프로젝트에서 조회할 수 있습니다.",
+        "Finder를 열 때 먼저 표시할 앱을 설정할 수 있습니다.",
+        "KakaoT의 두 프로젝트를 나란히 찾을 수 있고, 현재 릴리즈 태그를 모두 조회합니다."
+      ]
+    },
     {
       "version": "2.24.3",
       "title": "새 버전 안내 팝업",
