@@ -1,6 +1,100 @@
 {
-  "latestVersion": "2.20.0",
+  "latestVersion": "2.24.3",
   "releases": [
+    {
+      "version": "2.24.3",
+      "title": "새 버전 안내 팝업",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.24.3/navi-qa-api-finder-v2.24.3.zip",
+      "changes": ["새 버전을 감지하면 버전과 변경사항 요약을 표시합니다.", "안내에서 업데이트 보관함으로 바로 이동할 수 있습니다."]
+    },
+    {
+      "version": "2.24.2",
+      "title": "KNG 최신 릴리즈 버전 표시 수정",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.24.2/navi-qa-api-finder-v2.24.2.zip",
+      "changes": ["선택한 OS와 채널의 최신 KNG 릴리즈 버전을 표시합니다."]
+    },
+    {
+      "version": "2.24.1",
+      "title": "릴리즈 연도 선택 화살표 여백 조정",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.24.1/navi-qa-api-finder-v2.24.1.zip",
+      "changes": ["연도 선택 화살표를 오른쪽 테두리에서 조금 더 안쪽으로 배치했습니다."]
+    },
+    {
+      "version": "2.24.0",
+      "title": "내비 릴리즈 연도 선택",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.24.0/navi-qa-api-finder-v2.24.0.zip",
+      "changes": ["실제 릴리즈가 있는 연도만 표시하고 최신 연도를 기본으로 선택합니다.", "KNG를 2026년 목록에 표시합니다."]
+    },
+    {
+      "version": "2.23.1",
+      "title": "앱 전환 및 응답 오류 처리 개선",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.23.1/navi-qa-api-finder-v2.23.1.zip",
+      "changes": ["앱 전환 후 이전 조회 응답이 화면을 갱신하지 않도록 수정했습니다.", "통신 실패를 안내하고 유효하지 않은 배포 시각을 안전하게 표시합니다."]
+    },
+    {
+      "version": "2.23.0",
+      "title": "카카오대리 기사 앱 추가",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.23.0/navi-qa-api-finder-v2.23.0.zip",
+      "changes": ["카카오대리 기사 iOS 및 Android의 QA 릴리즈 조회와 설치 QR을 추가했습니다."]
+    },
+    {
+      "version": "2.22.3",
+      "title": "잘못 표시된 RT12 제거",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.22.3/navi-qa-api-finder-v2.22.3.zip",
+      "changes": ["26_RT12를 릴리즈 트레인 목록에서 제거하고 기존 캐시와 검색 기록에서 복원되지 않도록 수정했습니다."]
+    },
+    {
+      "version": "2.22.2",
+      "title": "KNG 분류 및 태그 선택 개선",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.22.2/navi-qa-api-finder-v2.22.2.zip",
+      "changes": ["내비 릴리즈 제목의 KNG를 인식해 별도 항목으로 표시합니다.", "KakaoT iOS에서 전체 보기를 제거하고 드롭다운 화살표 여백을 조정했습니다."]
+    },
+    {
+      "version": "2.22.1",
+      "title": "KakaoT 설치 QR 추가",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.22.1/navi-qa-api-finder-v2.22.1.zip",
+      "changes": ["KakaoT Android와 iOS 결과 카드에서 설치 QR을 열고 링크를 복사할 수 있습니다."]
+    },
+    {
+      "version": "2.22.0",
+      "title": "KakaoT Android 및 iOS 릴리즈 조회",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.22.0/navi-qa-api-finder-v2.22.0.zip",
+      "changes": [
+        "다른 앱 찾기에 KakaoT Android와 iOS를 추가했습니다.",
+        "OS별 지정 태그의 최근 릴리즈 조회와 설치 링크를 지원합니다."
+      ]
+    },
+    {
+      "version": "2.21.0",
+      "title": "IVI 카카오내비 BYD BF 추가",
+      "releasedAt": "2026-12-09",
+      "required": false,
+      "downloadUrl": "https://github.com/Luca0309/QA_API_RT_Finder/releases/download/v2.21.0/navi-qa-api-finder-v2.21.0.zip",
+      "changes": [
+        "다른 앱 찾기 > IVI에 카카오내비 BYD BF를 추가했습니다.",
+        "BF의 전체 릴리즈를 조회하고 목록이 비어 있으면 안내를 표시합니다."
+      ]
+    },
     {
       "version": "2.20.0",
       "title": "KakaoNavi 앱 디렉터리 및 화면 이동 개선",
